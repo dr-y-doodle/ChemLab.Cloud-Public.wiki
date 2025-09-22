@@ -33,7 +33,7 @@ Another way to provide input data is to use the results of previous calculations
 
 <img width="720" alt="2025-09-02_114802_cr" src="https://github.com/user-attachments/assets/21ac3b8a-9579-44ba-9214-de649779c655" />
 
-<img width="1280" height="680" alt="2025-09-02_114920_cr" src="https://github.com/user-attachments/assets/eebc00fd-57b7-40ec-b9cc-2e61a2b33fba" />
+<img width="720" alt="2025-09-02_114920_cr" src="https://github.com/user-attachments/assets/eebc00fd-57b7-40ec-b9cc-2e61a2b33fba" />
 
 
 6. After you press **Start** button, the Computation state will change to *Starting,* and then to *Running*. Wait until computation is complete. You will also receive an email notification when it's done, if you didn't turn it off. You may then proceed to the Computation Results.
