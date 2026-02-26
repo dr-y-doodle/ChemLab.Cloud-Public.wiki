@@ -7,7 +7,7 @@ Let us make a new computational job and run it. Instruction below is correct ass
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/b959a3e4-6a5d-42a0-827e-6183ab2f8cd9" />
 
 
-2. Fill in **Description** box and choose program package for which input data will be assembled. You may note that available options differ for different program packages. You also might be asked to demonstrate your license for certain packages to be able to use them. For our example we'll use Priroda package by D. Laikov.
+2. Fill in **Description** box and choose program package for which input data will be assembled. You may note that available options differ for different program packages. You also might be asked to demonstrate your license for certain packages to be able to use them. For our example we'll use [Priroda package by D. Laikov.](https://link.springer.com/article/10.1007/s11172-005-0329-x)
 
 3. Choose computational method and appropriate basis set. Then provide molecular structure in the form of Cartesian matrix. The Cartesian might be obtained from a file (another input, output or structural one, like .xyz), from a 3D molecular suit, like Chemcraft, or constructed right in CLC's editor. You can use a z-matrix representation in _Advanced_ editing mode, where you're essentially writing down all sections of the input file by hand.
 
